@@ -3,10 +3,10 @@
 Create an environment variable for XDEBUG_CONFIG and set the value to 'idekey=VSCODE'
 This is a more permanent solution for setting terminal environment variables:
 
-open ~/.bashrc or ~/.zshrc.
-insert the line export XDEBUG_CONFIG="idekey=VSCODE".
-save and close the file.
-run source ~/.bashrc or source ~/.zshrc to pick up your changes.
+1. open ~/.bashrc or ~/.zshrc.
+2. insert the line export XDEBUG_CONFIG="idekey=VSCODE".
+3. save and close the file.
+4. run source ~/.bashrc or source ~/.zshrc to pick up your changes.
 
 ## Xdebug config
 ```
