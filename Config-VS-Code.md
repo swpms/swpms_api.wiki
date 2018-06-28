@@ -1,4 +1,4 @@
-# Export Command
+## Export Command
 
 Create an environment variable for XDEBUG_CONFIG and set the value to 'idekey=VSCODE'
 This is a more permanent solution for setting terminal environment variables:
@@ -8,7 +8,7 @@ insert the line export XDEBUG_CONFIG="idekey=VSCODE".
 save and close the file.
 run source ~/.bashrc or source ~/.zshrc to pick up your changes.
 
-# Xdebug config
+## Xdebug config
 ```
 [xdebug]
 zend_extension         	= "php_xdebug.dll"
